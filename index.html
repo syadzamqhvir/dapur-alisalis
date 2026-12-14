@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dapur Alis - Masakan Rumahan</title>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Dapur Alis</a>
+  <nav><a href="#pesan">Cara Pesan</a><a href="#menu">Menu</a><a href="#unggul">Keunggulan</a><a href="#kontak">Kontak</a></nav>
+  <a class="tombol wa">Pesan Sekarang</a>
+</header>
+
+<section class="hero">
+  <div class="teks muncul">
+    <h1>Masakan Rumahan<br>Diantar ke Rumahmu</h1>
+    <p>Dimasak setiap pagi dari bahan segar pasar lokal.</p>
+  </div>
+  <img class="utama" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_Bakar_Ayam.JPG?width=1920" alt="Menu andalan" data-geser="-0.15">
+  <ul class="kategori"><li>Nasi Box</li><li>Lauk</li><li>Sambal</li><li>Camilan</li><li>Minuman</li><li>Tumpeng</li></ul>
+</section>
+
+<section class="dua" id="pesan">
+  <div class="hp">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_uduk_netherlands.jpg?width=960" alt="Tampilan daftar menu" data-geser="0.12">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/NasiTimbelAyamPenyet.JPG?width=960" alt="Tampilan pesanan" data-geser="0.22">
+  </div>
+  <div class="muncul">
+    <h2>Pesan Lewat HP</h2>
+    <p>Pilih menu, kirim pesan WhatsApp, lalu tunggu makanan sampai. Tidak perlu pasang aplikasi.</p>
+    <a class="tombol wa">Chat WhatsApp</a>
+  </div>
+</section>
+
+<section class="tengah" id="menu">
+  <h2 class="muncul">Menu Kami</h2>
+  <p class="muncul">Pilih kategori untuk melihat masakan hari ini.</p>
+  <div class="filter">
+    <button class="aktif" data-f="semua">Semua</button><button data-f="nasi">Nasi</button><button data-f="lauk">Lauk</button><button data-f="camilan">Camilan</button>
+  </div>
+  <div class="galeri">
+    <figure data-k="nasi"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_Liwet_Solo.jpg?width=960" alt="Foto masakan"></div><figcaption><h3>Nasi Liwet</h3><p>Nasi gurih santan, ayam suwir, dan telur.</p><a class="pesan" data-menu="Nasi Liwet">Pesan menu ini</a></figcaption></figure>
+    <figure data-k="lauk"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ayam_bakar_khas_Taliwang_2.JPG?width=960" alt="Foto masakan"></div><figcaption><h3>Ayam Bakar</h3><p>Dibakar dengan bumbu kecap dan rempah.</p><a class="pesan" data-menu="Ayam Bakar">Pesan menu ini</a></figcaption></figure>
+    <figure data-k="lauk"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rendang.JPG?width=960" alt="Foto masakan"></div><figcaption><h3>Rendang</h3><p>Daging sapi dimasak lama sampai bumbu meresap.</p><a class="pesan" data-menu="Rendang">Pesan menu ini</a></figcaption></figure>
+    <figure data-k="camilan"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Risoles_ku.jpg?width=960" alt="Foto masakan"></div><figcaption><h3>Risoles</h3><p>Kulit renyah dengan isian gurih.</p><a class="pesan" data-menu="Risoles">Pesan menu ini</a></figcaption></figure>
+    <figure data-k="nasi"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/NASI_KUNING.jpg?width=960" alt="Foto masakan"></div><figcaption><h3>Nasi Kuning</h3><p>Wangi kunyit, cocok untuk sarapan.</p><a class="pesan" data-menu="Nasi Kuning">Pesan menu ini</a></figcaption></figure>
+    <figure data-k="camilan"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Piscok_1.jpg?width=960" alt="Foto masakan"></div><figcaption><h3>Pisang Cokelat</h3><p>Pisang dan cokelat lumer dalam kulit lumpia.</p><a class="pesan" data-menu="Pisang Cokelat">Pesan menu ini</a></figcaption></figure>
+    <figure data-k="lauk"><div class="foto"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ikan_Pindang_Balado.jpg?width=960" alt="Foto masakan"></div><figcaption><h3>Ikan Balado</h3><p>Ikan goreng dengan sambal merah.</p><a class="pesan" data-menu="Ikan Balado">Pesan menu ini</a></figcaption></figure>
+  </div>
+</section>
+
+<section id="unggul">
+  <h2 class="muncul">Kenapa Kami</h2>
+  <p class="muncul">Hal yang kami jaga di setiap pesanan.</p>
+  <div class="kartu">
+    <article class="muncul"><i>🛵</i><h3>Antar di hari yang sama</h3></article>
+    <article class="muncul"><i>💬</i><h3>Balas chat dengan cepat</h3></article>
+    <article class="muncul"><i>🥬</i><h3>Bahan segar setiap pagi</h3></article>
+    <article class="muncul"><i>✅</i><h3>Dimasak di dapur bersih</h3></article>
+  </div>
+</section>
+
+<footer id="kontak">
+  <div class="ajakan muncul">
+    <h2>Lapar? Pesan Hari Ini</h2>
+    <p>Kirim pesananmu, kami siapkan hangat-hangat.</p>
+    <a class="tombol putih wa">Pesan Sekarang</a>
+  </div>
+  <div class="bawah">
+    <b>Dapur Alis</b>
+    <div><a href="#pesan">Cara Pesan</a><a href="#menu">Menu</a><a href="#unggul">Keunggulan</a></div>
+    <p>Buka setiap hari<br>07.00 - 19.00</p>
+  </div>
+  <p class="kredit">Foto: Wikimedia Commons (penulis dan lisensi di tiap tautan): <a href="https://commons.wikimedia.org/wiki/File:Nasi_Bakar_Ayam.JPG" target="_blank">1</a> · <a href="https://commons.wikimedia.org/wiki/File:Nasi_uduk_netherlands.jpg" target="_blank">2</a> · <a href="https://commons.wikimedia.org/wiki/File:NasiTimbelAyamPenyet.JPG" target="_blank">3</a> · <a href="https://commons.wikimedia.org/wiki/File:Nasi_Liwet_Solo.jpg" target="_blank">4</a> · <a href="https://commons.wikimedia.org/wiki/File:Ayam_bakar_khas_Taliwang_2.JPG" target="_blank">5</a> · <a href="https://commons.wikimedia.org/wiki/File:Rendang.JPG" target="_blank">6</a> · <a href="https://commons.wikimedia.org/wiki/File:Risoles_ku.jpg" target="_blank">7</a> · <a href="https://commons.wikimedia.org/wiki/File:NASI_KUNING.jpg" target="_blank">8</a> · <a href="https://commons.wikimedia.org/wiki/File:Piscok_1.jpg" target="_blank">9</a> · <a href="https://commons.wikimedia.org/wiki/File:Ikan_Pindang_Balado.jpg" target="_blank">10</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
